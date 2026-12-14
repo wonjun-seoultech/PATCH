@@ -475,3 +475,5 @@ PATCH is released under the [Apache 2.0 license](LICENSE). GPTQModel and lm-eval
 ## 🏅 Acknowledgement
 
 We appreciate the open-source efforts of [GPTQModel](https://github.com/ModelCloud/GPTQModel) and [lm-evaluation-harness](https://github.com/EleutherAI/lm-evaluation-harness).
+
+This work was supported by Institute of Information & communications Technology Planning & Evaluation (IITP, AI Computing Support Project for R&D) grant funded by the Korea government(MSIT) (High-Performance Research AI Computing Infrastructure Support at the 2 PFLOPS Scale, RS-2026-25505492)

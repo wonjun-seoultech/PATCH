@@ -1,0 +1,27 @@
+# Install torch first (see README), then:  pip install -r requirements.txt
+# then GPTQModel:  pip install --no-build-isolation gptqmodel==7.3.2
+transformers==5.14.1
+tokenizers==0.22.2
+accelerate==1.14.0
+safetensors==0.8.0
+huggingface_hub==1.26.0
+hf_xet==1.5.2
+datasets==5.0.1
+pyarrow==25.0.0
+numpy==2.2.6
+pandas==3.0.5
+sentencepiece==0.2.2
+protobuf==7.35.1
+lm_eval==0.4.12
+evaluate==0.4.6
+# build and runtime dependencies of gptqmodel 7.3.2
+torchao==0.18.0
+defuser==0.0.24
+pypcre==0.4.0
+tokenicer==0.0.14
+logbar==0.4.10
+device-smi==0.5.6
+threadpoolctl==3.6.0
+pillow==12.2.0
+ninja==1.13.0
+maturin==1.14.1
